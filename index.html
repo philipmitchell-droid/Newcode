@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>NewCode - Digital Experiences That Convert</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#ee2b2b",
+            "background-light": "#f8f6f6",
+          },
+          fontFamily: {
+            "display": ["Space Grotesk", "sans-serif"]
+          },
+          borderRadius: {
+            "DEFAULT": "0.5rem",
+            "lg": "1rem",
+            "xl": "1.5rem",
+            "full": "9999px"
+          },
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }.horizontal-scroll::-webkit-scrollbar {
+        height: 4px;
+    }
+    .horizontal-scroll::-webkit-scrollbar-track {
+        background: #f1f1f1;
+        border-radius: 10px;
+    }
+    .horizontal-scroll::-webkit-scrollbar-thumb {
+        background: #ccc;
+        border-radius: 10px;
+    }
+    .horizontal-scroll::-webkit-scrollbar-thumb:hover {
+        background: #999;
+    }
+  </style>
+</head>
+<body class="bg-background-light font-display text-[#181111]">
+<div class="relative flex min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 flex items-center justify-between whitespace-nowrap border-b border-solid border-gray-200/80 px-4 sm:px-8 md:px-10 py-3 bg-background-light/80 backdrop-blur-sm">
+<div class="flex items-center gap-4 text-[#181111]">
+<h2 class="text-[#181111] text-lg font-bold leading-tight tracking-[-0.015em]">NewCode Partnership</h2>
+</div>
+<div class="hidden md:flex flex-1 justify-end gap-8">
+<div class="flex items-center gap-9">
+<a class="text-[#181111] hover:text-primary text-sm font-medium leading-normal" href="#">About</a>
+<a class="text-[#181111] hover:text-primary text-sm font-medium leading-normal" href="#">Blog</a>
+<a class="text-[#181111] hover:text-primary text-sm font-medium leading-normal" href="#">Hitachi</a>
+<a class="text-[#181111] hover:text-primary text-sm font-medium leading-normal" href="#">Anser</a>
+<a class="text-[#181111] hover:text-primary text-sm font-medium leading-normal" href="#">Evolabel</a>
+<span class="text-sm font-medium">01942 228882</span>
+</div>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-primary text-white text-sm font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors">
+<span class="truncate">Brochure</span>
+</button>
+</div>
+<button class="md:hidden p-2 rounded-md hover:bg-gray-100">
+<span class="material-symbols-outlined text-[#181111]">menu</span>
+</button>
+</header>
+<main class="flex-1">
+<section class="relative w-full max-w-6xl mx-auto py-16 px-4 sm:px-8 lg:py-24">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+<div class="flex flex-col gap-6 text-left">
+<h1 class="text-[#181111] text-4xl sm:text-5xl lg:text-6xl font-black leading-tight tracking-[-0.033em]">
+                  Your Partners for Marking and Coding
+                </h1>
+<div class="bg-white p-8 rounded-xl shadow-2xl">
+<h3 class="text-2xl font-bold mb-6">Start Your Project Today</h3>
+<form class="flex flex-col gap-6" action="mailto:orders@wearenewcode.com" method="post" enctype="text/plain">
+<label class="flex flex-col">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181111] focus:outline-none focus:ring-2 focus:ring-primary/50 border border-gray-300 bg-gray-50 focus:border-primary h-12 placeholder:text-gray-500 p-3 text-base font-normal leading-normal" placeholder="Your Name" type="text" name="name"/>
+</label>
+<label class="flex flex-col">
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-[#181111] focus:outline-none focus:ring-2 focus:ring-primary/50 border border-gray-300 bg-gray-50 focus:border-primary h-12 placeholder:text-gray-500 p-3 text-base font-normal leading-normal" placeholder="Your Email" type="email" name="email"/>
+</label>
+<label class="flex flex-col">
+<textarea class="form-textarea flex w-full min-w-0 flex-1 resize-y overflow-hidden rounded-lg text-[#181111] focus:outline-none focus:ring-2 focus:ring-primary/50 border border-gray-300 bg-gray-50 focus:border-primary min-h-32 placeholder:text-gray-500 p-3 text-base font-normal leading-normal" placeholder="Tell us about your project" name="project"></textarea>
+</label>
+<button class="flex w-full sm:w-auto self-start min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-6 bg-primary text-white text-base font-bold leading-normal tracking-[0.015em] hover:bg-primary/90 transition-colors shadow-md hover:shadow-lg" type="submit">
+<span class="truncate">Get in Touch</span>
+</button>
+</form>
+</div>
+</div>
+<div class="w-full h-80 sm:h-96 lg:h-auto">
+<div class="h-full w-full bg-center bg-no-repeat bg-cover rounded-xl shadow-2xl" style='background-image: url("https://www.pak-tec.com/wp-content/uploads/2022/05/Hitachi_UX2_016_highres-1024x981.jpg"); transform: rotate(15deg) scale(1.1);'></div>
+</div>
+</div>
+</section>
+<section class="w-full max-w-6xl mx-auto py-16 px-4 sm:px-8 lg:py-24">
+<div class="text-left">
+<h2 class="text-[#181111] text-3xl sm:text-4xl font-bold leading-tight tracking-[-0.015em]">What We Do</h2>
+<p class="text-gray-700 text-base mt-4 max-w-2xl">We offer a complete suite of services to elevate your digital presence from concept to launch and beyond.</p>
+</div>
+</section>
+</main>
+<footer class="bg-gray-100">
+<div class="w-full max-w-6xl mx-auto py-12 px-4 sm:px-8 text-center text-gray-600">
+<p class="text-sm">© 2024 NewCode Partnership. All Rights Reserved.</p>
+</div>
+</footer>
+</div>
+</div>
+
+</body></html>
